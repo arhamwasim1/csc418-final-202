@@ -18,7 +18,7 @@ class CalculatorTest {
 
     // Personal formula: score(x) = 6x + 7
     @Test void scoreOfZeroIsTheConstant() { assertEquals(7, calc.score(0)); }
-    @Test void scoreOfFive() { assertEquals(99, calc.score(5)); }
+    @Test void scoreOfFive() { assertEquals(37, calc.score(5)); }
     @Test void scoreOfNegativeNumber() { assertEquals(-17, calc.score(-4)); }
     @Test void scoreOfLargeNumberDoesNotOverflow() {
         assertEquals(6_000_000_007L, calc.score(1_000_000_000));
