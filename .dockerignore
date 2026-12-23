@@ -1,2 +1,7 @@
-*
-!target/shopcalc.jar
+
+.git
+.gitignore
+.github
+.idea
+.vscode
+*.log
